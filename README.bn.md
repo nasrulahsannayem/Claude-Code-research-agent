@@ -181,18 +181,3 @@ MIN_RELEVANCE_SCORE=0.7
 - GitHub: [@nasrulahsannayem](https://github.com/nasrulahsannayem)
 - রিপোজিটরি: [Claude-Code-research-agent](https://github.com/nasrulahsannayem/Claude-Code-research-agent)
 
----
-
-<p align="center">
-  <svg width="200" height="4" viewBox="0 0 200 4" xmlns="http://www.w3.org/2000/svg">
-    <rect width="50%" height="4" fill="#e53935" rx="2"/>
-    <rect x="50%" width="50%" height="4" fill="#e53935" rx="2" opacity="0.3"/>
-  </svg>
-</p>
-
-<p align="center" style="color: #888;">
-  তৈরি করা হয়েছে <svg width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
-    <circle cx="12" cy="12" r="10" fill="#e53935"/>
-    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-4-4h8l-4 4zm0-5l-4-4h8l-4 4z" fill="white"/>
-  </svg> Claude Code দিয়ে
-</p>
