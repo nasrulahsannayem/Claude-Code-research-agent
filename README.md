@@ -9,7 +9,7 @@
 
 > **Automated daily research paper discovery with LLM evaluation, URL/title verification, and anti-injection guardrails.**
 
-> **আস্তানা:** [বাংলা ভার্সন / Bangla version](README.bn.md)
+>  [বাংলা ভার্সন / Bangla version](README.bn.md)
 
 ---
 
